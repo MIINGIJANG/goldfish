@@ -1,0 +1,17 @@
+# 푸시·PR 마다 단위 테스트 실행 (src/App.test.tsx, vitest)
+# ait 도구가 Node.js 24 이상을 요구해서 Node 24 로 설치함
+name: 테스트
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
