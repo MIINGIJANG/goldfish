@@ -60,4 +60,4 @@ npm run build
 잠깐 보이는 숫자를 기억해 자기 기억력을 동물로 확인하는 앱인토스 미니앱. Vite, React, TypeScript와 앱인토스 WebView SDK로 만들었어요.
 
 - 문서: [프로젝트 개요](docs/overview.md)
-- 개발: 장민기 (mingijang@yu.ac.kr)
+- 개발: 장민기 (min030415y11@icloud.com)
